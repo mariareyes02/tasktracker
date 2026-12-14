@@ -16,4 +16,16 @@ public class Main {
             System.out.println("2. " + task2);
         }
     }
+
+    public static void countTasks() {
+        int total = tasks.size();
+        int done = 0;
+        for (Task task : tasks) {
+            if (task.isDone()) {
+                done++;
+            }
+        }
+
+        System.out.println(done + "/" + total + " tasks complete");
+    }
 }
