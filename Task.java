@@ -4,9 +4,21 @@ public class Task {
 
     static ArrayList<Task> tasks = new ArrayList<>();
 
+    private final String name;
+    private final String priority;
     private boolean isDone;
 
     public Task(boolean isDone) {
+        this("Task", "normal", isDone);
+    }
+
+    public Task(String name, String priority) {
+        this(name, priority, false);
+    }
+
+    private Task(String name, String priority, boolean isDone) {
+        this.name = name;
+        this.priority = priority;
         this.isDone = isDone;
     }
 

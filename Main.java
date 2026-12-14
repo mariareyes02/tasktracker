@@ -1,4 +1,16 @@
 public class Main {
+
+
+    public static void addTask(String taskName) {
+        addTask(taskName, "normal");
+    }
+
+    public static void addTask(String taskName, String priority) {
+        Task.tasks.add(new Task(taskName, priority));
+        System.out.println("Added task: " + taskName +
+                " (priority: " + priority + ")");
+    }
+
     public static void main(String[] args) {
         String task1 = "Buy milk";
         String task2 = "Walk the dog";
@@ -6,8 +18,10 @@ public class Main {
         boolean task2Removed = true;
 
         System.out.println("My Tasks:");
-        /* System.out.println("1. " + task1);
-        System.out.println("2. " + task2); */
+        /*
+         * System.out.println("1. " + task1);
+         * System.out.println("2. " + task2);
+         */
 
         if (!task1Removed) {
             System.out.println("1. " + task1);
