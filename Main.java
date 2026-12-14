@@ -1,5 +1,6 @@
-public class Main {
+import java.util.ArrayList;
 
+public class Main {
 
     public static void addTask(String taskName) {
         addTask(taskName, "normal");
@@ -9,6 +10,16 @@ public class Main {
         Task.tasks.add(new Task(taskName, priority));
         System.out.println("Added task: " + taskName +
                 " (priority: " + priority + ")");
+    }
+
+    public static void listTasks() {
+        ArrayList<Task> sorted = new ArrayList<>(Task.tasks);
+        sorted.sort((a, b) -> Boolean.compare(a.done(), b.done()));
+        for (int i = 0; i < sorted.size(); i++) {
+            Task t = sorted.get(i);
+            String status = t.done() ? "x" : " ";
+            System.out.println((i + 1) + ". [" + status + "] " + t.getName());
+        }
     }
 
     public static void main(String[] args) {

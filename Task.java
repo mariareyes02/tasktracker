@@ -26,6 +26,10 @@ public class Task {
         return isDone;
     }
 
+    public String getName() {
+        return name;
+    }
+
     public static void main(String[] args) {
         tasks.add(new Task(false));
         tasks.add(new Task(true));
