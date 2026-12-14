@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import java.util.ArrayList;
 
 public class Main {
@@ -43,7 +42,6 @@ public class Main {
         }
     }
 }
-=======
 public class Main {
     public static void main(String[] args) {
         String task1 = "Buy milk";
@@ -81,4 +79,3 @@ public class Main {
         }
     }
 }
->>>>>>> 16a35bab78b5590e64294dec0194666018abe527
